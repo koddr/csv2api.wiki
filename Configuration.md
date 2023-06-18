@@ -73,4 +73,76 @@ This section accepts a list of strings. Allows you to specify the order of the f
 
 This section takes the value of a string. Allows you to specify a separator between columns in a CSV data file.
 
-The setting must match the parameters of the Go standard library package: https://pkg.go.dev/encoding/csv#Writer
+❗️ Please note: the setting must match the parameters of the Go standard library: https://pkg.go.dev/encoding/csv#Writer
+
+## `api`
+
+This section accepts many parameters and objects. Allows you to specify settings for your REST API instance.
+
+### `base_url`
+
+### `base_url_schema`
+
+### `auth_method`
+
+### `token`
+
+### `request_timeout`
+
+### `update_endpoint`
+
+#### `endpoint_name`
+
+
+
+#### `content_type`
+
+
+
+#### `add_pk_to_endpoint_name`
+
+
+
+#### `http_method`
+
+
+
+#### `endpoint_body`
+
+Accepts the object. Allows you to describe in a simple format the structure of the body of a request.
+
+For example, if your API endpoint has a body structure like this:
+
+```json
+{
+  "data": {
+    "order": "1",
+    "attributes": {
+      "tags": [
+        "new",
+        "paid"
+      ]
+    }
+  }
+}
+```
+
+Then the configuration for this subsection will be like this:
+
+```yaml
+api:
+
+  # ...
+
+  update_endpoint:
+
+    # ...
+
+    endpoint_body:
+      data:
+        order: id
+        attributes:
+          tags: tags
+```
+
+❗️ Please note: you must use exactly the field/column names, that you specified in the `columns_order` and `update_fields` sections.
