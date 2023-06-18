@@ -34,7 +34,7 @@ api:
     http_method: PATCH
     endpoint_body:
       data:
-        id: id
+        order: id
         attributes:
           tags: tags
 
@@ -71,7 +71,7 @@ This section accepts a list of strings. Allows you to specify the order of the f
 
 ## `csv_separator`
 
-This section takes the value of a string. Allows you to specify a separator between columns in a CSV data file.
+This section accepts the value of a string. Allows you to specify a separator between columns in a CSV data file.
 
 ❗️ Please note: the setting must match the parameters of the Go standard library: https://pkg.go.dev/encoding/csv#Writer
 
@@ -81,11 +81,21 @@ This section accepts many parameters and objects. Allows you to specify settings
 
 ### `base_url`
 
+This section accepts the value of a string. Allows you to specify a base URL address (host) for your REST API.
+
 ### `base_url_schema`
+
+This section accepts the one of the values: `http` or `https`. Allows you to specify an HTTP schema for the base URL address (host) for your REST API.
 
 ### `auth_method`
 
+This section accepts the one of the values. Allows you to specify an auth method for making requests to your REST API.
+
+For example, `Bearer`.
+
 ### `token`
+
+❗️ Please note: to be built into the configuration correctly, you must specify environment variables in object style, but use underscores (`_`) instead of dots (`.`).
 
 ### `request_timeout`
 
