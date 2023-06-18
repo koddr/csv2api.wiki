@@ -65,7 +65,7 @@ This is useful when you need to keep track of which PK (IDs) have been filtered,
 
 ## `columns_order`
 
-This section accepts a list of lines. Allows you to specify the order of the fields for filtering and updating.
+This section accepts a list of strings. Allows you to specify the order of the fields for filtering and updating.
 
 ❗️ Please note: the first element in this list is the primary key (PK), which will be used in other configuration sections.
 
