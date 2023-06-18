@@ -1,6 +1,4 @@
-In this section, we'll take a closer look at how you can quickly and easily set up a configuration file to start implementing any of your tasks.
-
-You can use absolutely any format of configuration file:
+In this section, we'll take a closer look at how you can quickly and easily set up a configuration file to start implementing any of your tasks. You can use absolutely any format of configuration file:
 
 - JSON
 - YAML
