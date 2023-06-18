@@ -59,6 +59,12 @@ Let's look at each section in more detail.
 
 ## `save_filtered_pk_to_csv`
 
-This section accepts true or false and allows you to specify whether to save the filtered primary keys (PK) to a CSV file.
+This section accepts `true` or `false` and allows you to specify whether to save the filtered primary keys (PK) to a CSV file.
 
 This is useful when you need to keep track of which PK (IDs) have been filtered, to control how they change in the database or elsewhere.
+
+## `columns_order`
+
+This section accepts a list of lines. It allows you to specify the order of the fields for filtering and updating.
+
+❗️ Please note: the first element in this list is the primary key, which will be used in other configuration sections.
