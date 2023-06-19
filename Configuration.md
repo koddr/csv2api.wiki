@@ -99,6 +99,14 @@ This section accepts a string. Allows you to specify an auth token for making re
 
 **WARNING: do not forget to add your config file to a `.gitignore`, if you place API token to this section!**
 
+It is recommended to keep such data under protection, for example by using environment variables. For example, you can specify a token like this when you start the parser: 
+
+```console
+MYVAR_API_TOKEN=secret-1234567 csv2api -c /path/to/config.yml -d /path/to/data.csv -e MYVAR
+```
+
+During initialization, the parser will insert your token from env into this configuration section by itself.
+
 ❗️ Please note: to be built into the configuration correctly, you must specify environment variables in object style, but use underscores (`_`) instead of dots (`.`).
 
 ### `request_timeout`
