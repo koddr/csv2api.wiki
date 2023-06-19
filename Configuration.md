@@ -89,11 +89,15 @@ This section accepts the one of the values: `http` or `https`. Allows you to spe
 
 ### `auth_method`
 
-This section accepts the one of the values. Allows you to specify an auth method for making requests to your REST API.
+This section accepts a string. Allows you to specify an auth method for making requests to your REST API.
 
 For example, `Bearer`.
 
 ### `token`
+
+This section accepts a string. Allows you to specify an auth token for making requests to your REST API. 
+
+**WARNING: do not forget to add your config file to a `.gitignore`, if you place API token to this section!**
 
 ❗️ Please note: to be built into the configuration correctly, you must specify environment variables in object style, but use underscores (`_`) instead of dots (`.`).
 
