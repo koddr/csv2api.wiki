@@ -59,7 +59,7 @@ Let's look at each section in more detail.
 
 ## `save_filtered_pk_to_csv`
 
-This section accepts `true` or `false`. Allows you to specify whether to save the filtered primary keys (PK) to a CSV file.
+This section accepts a boolean (`true` or `false`) value. Allows you to specify whether to save the filtered primary keys (PK) to a CSV file.
 
 This is useful when you need to keep track of which PK (IDs) have been filtered, to control how they change in the database or elsewhere.
 
@@ -71,7 +71,7 @@ This section accepts a list of strings. Allows you to specify the order of the f
 
 ## `csv_separator`
 
-This section accepts the value of a string. Allows you to specify a separator between columns in a CSV data file.
+This section accepts a string. Allows you to specify a separator between columns in a CSV data file.
 
 ❗️ Please note: the setting must match the parameters of the Go standard library: https://pkg.go.dev/encoding/csv#Writer
 
@@ -81,7 +81,7 @@ This section accepts many parameters and objects. Allows you to specify settings
 
 ### `base_url`
 
-This section accepts the value of a string. Allows you to specify a base URL address (host) for your REST API.
+This section accepts a string. Allows you to specify a base URL address (host) for your REST API.
 
 ### `base_url_schema`
 
@@ -111,23 +111,35 @@ During initialization, the parser will insert your token from env into this conf
 
 ### `request_timeout`
 
+This section accepts an int. Allows you to specify a request timeout for HTTP client. 
+
 ### `update_endpoint`
+
+This section accepts object. Allows you to specify endpoint to update actions from your REST API.
 
 #### `endpoint_name`
 
+This section accepts a string. Allows you to specify an endpoint name (path).
 
+For example, if you need to set a primary key (PK) to endpoint path, this section support Go markers (like you use in `fmt.Sprintf` function):
+
+```yaml
+endpoint_name: /api/v1/order/%s # <-- '%s' is a stub where PK will be inserted
+``` 
 
 #### `content_type`
 
-
+This section accepts a string. Allows you to specify an endpoint's `Content-Type`.
 
 #### `add_pk_to_endpoint_name`
 
+This section accepts a boolean (`true` or `false`) value. Allows you to set a primary key (PK) to the endpoint name (path).
 
+❗️ Please note: if you set this setting to `true`, then you must necessarily specify a stub in the `endpoint_name` option.
 
 #### `http_method`
 
-
+This section accepts a string. Allows you to specify an endpoint's HTTP method.
 
 #### `endpoint_body`
 
