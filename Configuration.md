@@ -183,7 +183,7 @@ api:
 
 ## `filter_columns`
 
-This section accepts an object. Allows you to describe in a simple format the structure of the filter for input data.
+This section accepts a list of objects. Allows you to describe in a simple format the structure of the filter for input data.
 
 ### `column_name`
 
@@ -206,6 +206,48 @@ Only for `int` values:
 - `LTE` – less than or equal to the given value (`<=`)
 
 ### `value`
+
+This section accepts a string. Allows you to specify a column value for filtering.
+
+❗️ Please note: if the value should be empty, specify it as `''`.
+
+## `update_fields`
+
+This section accepts a list of objects. Allows you to specify fields to be updated in your REST API.
+
+### `field_name`
+
+### `values`
+
+This section accepts a list of strings. Allows you to specify field value(s) to be updated in your REST API.
+
+### `conditions`
+
+This section accepts a list of objects. Allows you to specify conditions for the field.
+
+❗️ Please note: there is a logical `AND` between all conditions.
+
+#### `column_name`
+
+This section accepts a string. Allows you to specify a column name for filtering.
+
+#### `condition`
+
+This section accepts the one of the values: `EQ`, `NEQ`, `GT`, `LT`, `GTE`, `LTE`. Allows you to specify a condition for filtering.
+
+For `string` or `int` values:
+
+- `EQ` – equals to the given value (`==`)
+- `NEQ` – not equals to the given value (`!=`)
+
+Only for `int` values:
+
+- `GT` – greater than the given value (`>`)
+- `LT` – less than the given value (`<`)
+- `GTE` – greater than or equal to the given value (`>=`)
+- `LTE` – less than or equal to the given value (`<=`)
+
+#### `value`
 
 This section accepts a string. Allows you to specify a column value for filtering.
 
