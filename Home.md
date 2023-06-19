@@ -6,5 +6,6 @@ There are general recommendations for **preparing** configuration and input data
 
 - [Configuration](https://github.com/koddr/csv2api/wiki/Configuration)
 - [Input CSV data file](https://github.com/koddr/csv2api/wiki/Input-CSV-data-file)
+- [FAQ](https://github.com/koddr/csv2api/wiki/FAQ)
 
 [csv2api_link]: https://github.com/koddr/csv2api
