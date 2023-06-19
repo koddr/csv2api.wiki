@@ -21,5 +21,6 @@ filter_columns:
 
 This filter will work if and only if:
 
-1. The column with the name `order_id` will have a non-empty value;
-2. The column named `is_paid` will contain the value `'1'`.
+- The column with the name `order_id` will have a non-empty value;
+- AND
+- The column named `is_paid` will contain the value `'1'`.
