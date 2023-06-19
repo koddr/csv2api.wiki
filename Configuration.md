@@ -217,9 +217,11 @@ This section accepts a list of objects. Allows you to specify fields to be updat
 
 ### `field_name`
 
+This section accepts a string. Allows you to specify a field name for updating in your REST API.
+
 ### `values`
 
-This section accepts a list of strings. Allows you to specify field value(s) to be updated in your REST API.
+This section accepts a list of strings. Allows you to specify field value(s) for updating in your REST API.
 
 ### `conditions`
 
