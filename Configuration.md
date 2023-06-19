@@ -67,13 +67,13 @@ This is useful when you need to keep track of which PK (IDs) have been filtered,
 
 This section accepts a list of strings. Allows you to specify the order of the fields for filtering and updating.
 
-❗️ Please note: the first element in this list is the primary key (PK), which will be used in other configuration sections.
+> ❗️ Please note: the first element in this list is the primary key (PK), which will be used in other configuration sections.
 
 ## `csv_separator`
 
 This section accepts a string. Allows you to specify a separator between columns in a CSV data file.
 
-❗️ Please note: the setting must match the parameters of the Go standard library: https://pkg.go.dev/encoding/csv#Writer
+> ❗️ Please note: the setting must match the parameters of the Go standard library: https://pkg.go.dev/encoding/csv#Writer
 
 ## `api`
 
@@ -107,7 +107,7 @@ MYVAR_API_TOKEN=secret-1234567 csv2api -c /path/to/config.yml -d /path/to/data.c
 
 During initialization, the parser will insert your token from env into this configuration section by itself.
 
-❗️ Please note: to be built into the configuration correctly, you must specify environment variables in object style, but use underscores (`_`) instead of dots (`.`).
+> ❗️ Please note: to be built into the configuration correctly, you must specify environment variables in object style, but use underscores (`_`) instead of dots (`.`).
 
 ### `request_timeout`
 
@@ -135,7 +135,7 @@ This section accepts a string. Allows you to specify an endpoint's `Content-Type
 
 This section accepts a boolean (`true` or `false`) value. Allows you to set a primary key (PK) to the endpoint name (path).
 
-❗️ Please note: if you set this setting to `true`, then you must necessarily specify a stub in the `endpoint_name` option.
+> ❗️ Please note: if you set this setting to `true`, then you must necessarily specify a stub in the `endpoint_name` option.
 
 #### `http_method`
 
@@ -179,11 +179,13 @@ api:
           tags: tags
 ```
 
-❗️ Please note: you must use exactly the field/column names, that you specified in the `columns_order` and `update_fields` sections.
+> ❗️ Please note: you must use exactly the field/column names, that you specified in the `columns_order` and `update_fields` sections.
 
 ## `filter_columns`
 
 This section accepts a list of objects. Allows you to describe in a simple format the structure of the filter for input data.
+
+> ❗️ Please note: there is a logical `AND` between all filters.
 
 ### `column_name`
 
@@ -209,7 +211,7 @@ Only for `int` values:
 
 This section accepts a string. Allows you to specify a column value for filtering.
 
-❗️ Please note: if the value should be empty, specify it as `''`.
+> ❗️ Please note: if the value should be empty, specify it as `''`.
 
 ## `update_fields`
 
@@ -227,7 +229,7 @@ This section accepts a list of strings. Allows you to specify field value(s) for
 
 This section accepts a list of objects. Allows you to specify conditions for the field.
 
-❗️ Please note: there is a logical `AND` between all conditions.
+> ❗️ Please note: there is a logical `AND` between all conditions.
 
 #### `column_name`
 
@@ -253,4 +255,4 @@ Only for `int` values:
 
 This section accepts a string. Allows you to specify a column value for filtering.
 
-❗️ Please note: if the value should be empty, specify it as `''`.
+> ❗️ Please note: if the value should be empty, specify it as `''`.
