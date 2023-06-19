@@ -143,7 +143,7 @@ This section accepts a string. Allows you to specify an endpoint's HTTP method.
 
 #### `endpoint_body`
 
-Accepts the object. Allows you to describe in a simple format the structure of the body of a request.
+This section accepts an object. Allows you to describe in a simple format the structure of the body of a request.
 
 For example, if your API endpoint has a body structure like this:
 
@@ -180,3 +180,33 @@ api:
 ```
 
 ❗️ Please note: you must use exactly the field/column names, that you specified in the `columns_order` and `update_fields` sections.
+
+## `filter_columns`
+
+This section accepts an object. Allows you to describe in a simple format the structure of the filter for input data.
+
+### `column_name`
+
+This section accepts a string. Allows you to specify a column name for filtering.
+
+### `condition`
+
+This section accepts the one of the values: `EQ`, `NEQ`, `GT`, `LT`, `GTE`, `LTE`. Allows you to specify a condition for filtering.
+
+For `string` or `int` values:
+
+- `EQ` – equals to the given value (`==`)
+- `NEQ` – not equals to the given value (`!=`)
+
+Only for `int` values:
+
+- `GT` – greater than the given value (`>`)
+- `LT` – less than the given value (`<`)
+- `GTE` – greater than or equal to the given value (`>=`)
+- `LTE` – less than or equal to the given value (`<=`)
+
+### `value`
+
+This section accepts a string. Allows you to specify a column value for filtering.
+
+❗️ Please note: if the value should be empty, specify it as `''`.
